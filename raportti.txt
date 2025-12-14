@@ -1,0 +1,10 @@
+Raportti — Vuosi 2025
+Laadittu: 14.12.2025 16:01
+
+YHTEENVETO
+------------------------------------------------
+Rivejä analysoitu: 8040
+Netto-kulutus:   7 281,359 kWh
+Netto-tuotanto:  2 806,901 kWh
+Vuoden keskilämpötila (keskiarvo): 7.8 °C
+------------------------------------------------
