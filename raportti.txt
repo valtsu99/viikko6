@@ -1,10 +1,30 @@
-Raportti — Vuosi 2025
-Laadittu: 14.12.2025 16:01
-
-YHTEENVETO
-------------------------------------------------
-Rivejä analysoitu: 8040
-Netto-kulutus:   7 281,359 kWh
-Netto-tuotanto:  2 806,901 kWh
-Vuoden keskilämpötila (keskiarvo): 7.8 °C
-------------------------------------------------
+Kuitti: Päiväkohtainen yhteenveto 2025-02-01 — 2025-02-17
+Laadittu: 14.12.2025 16:14
+------------------------------------------------------------------------
+PVM        | Netto(kWh)   | Kulutus(kWh) | Tuotanto(kWh) | Vuorokauden keski°C
+------------------------------------------------------------------------
+2025-02-01     -46.506 kWh   kul:  46.506   tuo:   0.000   temp: -0.8°C
+2025-02-02     -51.094 kWh   kul:  51.094   tuo:   0.000   temp: -1.8°C
+2025-02-03     -56.018 kWh   kul:  56.018   tuo:   0.000   temp: -6.0°C
+2025-02-04     -63.584 kWh   kul:  63.584   tuo:   0.000   temp: -9.8°C
+2025-02-05     -50.913 kWh   kul:  50.913   tuo:   0.000   temp: -0.7°C
+2025-02-06     -48.443 kWh   kul:  48.443   tuo:   0.000   temp: -0.2°C
+2025-02-07     -48.558 kWh   kul:  48.558   tuo:   0.000   temp: -1.4°C
+2025-02-08     -52.369 kWh   kul:  52.369   tuo:   0.000   temp: -3.6°C
+2025-02-09     -51.488 kWh   kul:  51.488   tuo:   0.000   temp: -3.1°C
+2025-02-10     -44.937 kWh   kul:  44.937   tuo:   0.000   temp: -2.3°C
+2025-02-11     -46.723 kWh   kul:  46.723   tuo:   0.000   temp: -3.4°C
+2025-02-12     -51.726 kWh   kul:  51.726   tuo:   0.000   temp: -2.7°C
+2025-02-13     -48.552 kWh   kul:  48.965   tuo:   0.413   temp: -5.0°C
+2025-02-14     -67.782 kWh   kul:  67.782   tuo:   0.000   temp: -7.3°C
+2025-02-15     -56.346 kWh   kul:  56.346   tuo:   0.000   temp: -7.9°C
+2025-02-16     -59.032 kWh   kul:  59.032   tuo:   0.000   temp:-10.1°C
+2025-02-17     -54.830 kWh   kul:  54.830   tuo:   0.000   temp: -7.1°C
+------------------------------------------------------------------------
+YHTEENVETO: Rivejä (tunteja): 408   Päiviä: 17
+Kokonaisnetto (tuotanto - kulutus): -898,901 kWh
+Netto-kulutus yhteensä: 899,314 kWh
+Netto-tuotanto yhteensä: 0,413 kWh
+Päivien keskilämpötila (keskiarvo): -4.3 °C
+Suurin nettotuotantopäivä: 2025-02-10 = -44,937 kWh
+Suurin nettokulutuspäivä: 2025-02-14 = 67,782 kWh

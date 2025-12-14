@@ -79,7 +79,7 @@ def lue_data(tiedoston_nimi:str) -> list:
     polku = os.path.join(os.path.dirname(os.path.abspath(__file__)), tiedoston_nimi)
     try:
         with open(polku, "r", encoding="utf-8") as f:
-            next(f)  """ohitetaan otsikkorivi"""
+            next(f) 
             for line in f:
                 line = line.strip()
                 if not line:
@@ -229,7 +229,7 @@ def main():
             day_summaries = []
             for d in sorted(paivat):
                 rows = paivat[d]
-                net_balance = sum((r[2] - r[1]) for r in rows)            """tuotanto - kulutus (netto)"""
+                net_balance = sum((r[2] - r[1]) for r in rows)            #Stuotanto - kulutus (netto)
                 net_kul = sum(max(r[1] - r[2], 0) for r in rows)
                 net_tuo = sum(max(r[2] - r[1], 0) for r in rows)
                 avg_temp = sum(r[3] for r in rows) / len(rows)
